@@ -267,7 +267,7 @@ if (fine && !reduce) {
 
 /* ===== EFFECT 3: 3D "let's collab" goo button (Venom Button by exteestudio, MIT) ===== */
 (function collab() {
-  const frame = $("#venomFrame"), hit = $("#venomHit"), SPEED_TEST = true;
+  const frame = $("#venomFrame"), hit = $("#venomHit"), SPEED_TEST = false;
   hit.textContent = C.collab.label; hit.href = C.collab.link;
   if (/^https?:/.test(C.collab.link)) { hit.target = "_blank"; hit.rel = "noopener"; }
   let geo = null, ready = false, rect = null;
