@@ -1,13 +1,13 @@
 /* ===== ALL YOUR CONTENT IS HERE. Edit this, nothing else. ===== */
 const CONTENT = {
   first: "Mishkat", last: "Noor",
-  role: "MSE Student",
+  role: "Undergrad Student",
   code: "ID · 2513012",
   strapText: "MSE STUDENT • MISHKAT NOOR • ",
   badge: "Open to collaborations",
-  tagline: "Materials science student at RUET. I turn how materials behave into clear code, models and presentations.",
+  tagline: "Materials science & engineering student at RUET. I turn how materials behave into clear code, models and presentations.",
   tools: ["AutoCAD", "Code::Blocks", "MATLAB", "SolidWorks", "MS Excel", "MS PowerPoint", "MS Word"],
-  skills: ["Materials science", "C programming", "MATLAB", "CAD design", "Science communication", "Presentations", "Content writing", "Data analysing", "Team management", "Leadership"],
+  skills: ["Materials handling", "C programming", "MATLAB", "CAD design", "Science journalism", "Presentations", "Content writing", "Data analysing", "Team management", "Leadership"],
   rails: [
     { title: "Programs", note: "Basic C", vis: 1.6, items: [
       { tag: "C program", title: "THERMOGAP 2.0", text: "Thermal expansion and clearance analyzer." },
@@ -26,11 +26,11 @@ const CONTENT = {
   aboutTitle: "I like explaining how materials work.",
   about: [
     "I’m Mishkat Noor, an undergraduate student of Materials Science and Engineering at Rajshahi University of Engineering & Technology.",
-    "I’m a General Member at the IEOM RUET Student Chapter (since 5 October 2026) and at the Astronomy & Science Society of RUET (since 25 August 2026), and an Executive Member at Tachyon (since 2 December 2025). Before that, I was an Executive Member at the DMRC Science Club, Dhaka, from January 2024 to February 2025."
+    "I’m a General Member at the IEOM RUET Student Chapter (since 5 October 2026) and at the Astronomy & Science Society of RUET (since 25 August 2026) and an Executive Member at Tachyon (since 2 December 2025). Before that, I was an Executive Member at the DMRC Science Club, Dhaka, from January 2024 to February 2025."
   ],
   strengths: ["Materials thinking", "Programming in C", "Science communication", "Content writing", "Data analysing", "Team management", "Leadership"],
   education: [
-    ["Rajshahi University of Engineering & Technology, Rajshahi-6204", ["Department of Materials Science & Engineering", "B.Sc. [Engg.] in Materials Science & Engineering"], "2026-Present"],
+    ["Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204", ["Department of Materials Science & Engineering", "B.Sc. [Engg.] in Materials Science & Engineering"], "2026-Present"],
     ["Dr. Mahbubur Rahman Mollah College, Jatrabari, Dhaka", ["Higher Secondary Certificate (HSC)", "Group: Science"], "2023-2024 (HSC 25)"],
     ["Haji Md. Ekhlasuddin Bhuiyan High School & College, Rupganj, Narayanganj", ["Secondary School Certificate (SSC)", "Group: Science"], "2021-2022 (SSC 23)"]
   ],
@@ -39,7 +39,7 @@ const CONTENT = {
   contactTitle: "Let’s make something worth sharing.",
   email: "2513012@student.ruet.ac.bd",
   phone: "+8801577380513",
-  uni: "Rajshahi University of Engineering & Technology (RUET)",
+  uni: "Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204",
   socials: [["WhatsApp", "https://wa.me/8801577380513", "whatsapp"], ["LinkedIn", "https://www.linkedin.com/in/mishkat-noor16", "linkedin"]],
   photos: { card: "assets/me-card.webp", normal: "assets/me-front.webp", mask: "assets/me-mask.webp" },
   collab: { label: "let’s collab", link: "#contact" }
