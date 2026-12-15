@@ -14,7 +14,7 @@ const CONTENT = {
       { tag: "C program", title: "Tensile Load Safety Checker", text: "Checks whether a tensile load is safe." },
       { tag: "Proposal", title: "Corrosion Rate Calculator", text: "Calculates corrosion rate by weight loss method." } ] },
     { title: "Presentations", note: "Slides", vis: 2.6, items: [
-      { tag: "Slides", title: "Bangladeshi Numismatics", text: "A historical journey to Bangladeshi Money System" , img: "assets/slide-numismatics.jpg"},
+      { tag: "Slides", title: "Bangladeshi Numismatics", text: "A historical journey to Bangladeshi Money System", img: "assets/slide-numismatics.jpg" },
       { tag: "Group talk", title: "From Gen Z to Gen Alpha", text: "Language Evolution and Our Perspective.", img: "assets/slide-genz.jpg" } ] }
   ],
   steps: [
@@ -42,7 +42,7 @@ const CONTENT = {
   uni: "Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204",
   socials: [["WhatsApp", "https://wa.me/8801577380513", "whatsapp"], ["LinkedIn", "https://www.linkedin.com/in/mishkat-noor16", "linkedin"]],
   photos: { card: "assets/me-card.webp", normal: "assets/me-front.webp", mask: "assets/me-mask.webp" },
-  collab: { label: "let’s collab", link: "#contact" }
+  collab: { label: "Contact Info", link: "#contact" }
 };
 
 /* ===== helpers ===== */
