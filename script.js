@@ -69,7 +69,7 @@ $("#strapText").textContent = C.strapText.repeat(8);
 $("#rails").innerHTML = C.rails.map((r, i) => `
   <div class="rail__head"><div><h3>${r.title}</h3><small>${r.note}</small></div>
     <div class="arrows"><button type="button" data-rail="${i}" data-dir="-1" aria-label="Previous">←</button><button type="button" data-rail="${i}" data-dir="1" aria-label="Next">→</button></div></div>
-  <div class="rail" id="rail${i}" style="--vis:${r.vis}">${r.items.map((p) => `<article class="pcard"${p.img ?  style="background-image:linear-gradient(180deg,rgba(18,17,16,.15),rgba(18,17,16,.88)),url('${p.img}')" : ""}><span class="pcard__tag">${p.tag}</span><div><h4>${p.title}</h4><p>${p.text}</p></div></article>`).join("")}</div>`).join("");
+  <div class="rail" id="rail${i}" style="--vis:${r.vis}">${r.items.map((p) => `<article class="pcard"$${p.img ? ' style="background-image:linear-gradient(180deg,rgba(18,17,16,.15),rgba(18,17,16,.88)),url(' + p.img + ')"' : ""}><span class="pcard__tag">${p.tag}</span><div><h4>${p.title}</h4><p>${p.text}</p></div></article>`).join("")}</div>`).join("");
 document.querySelectorAll(".arrows button").forEach((b) => b.addEventListener("click", () => {
   const rail = $("#rail" + b.dataset.rail); rail.scrollBy({ left: rail.clientWidth * 0.8 * b.dataset.dir, behavior: "smooth" });
 }));
