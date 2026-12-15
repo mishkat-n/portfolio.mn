@@ -103,7 +103,7 @@ let loaderGone = false, onLoaded = [];
 (function runLoader() {
   const t0 = performance.now(), dur = reduce ? 80 : 850;
   const f = (now) => {
-    const k = Math.min(1, (now - t0) / dur); $("#tc").textContent = tc(k * 0.88);
+    const k = Math.min(1, (now - t0) / dur); $("#tc").textContent = tc(k * 0.484);
     if (k < 1) return requestAnimationFrame(f);
     $("#loader").classList.add("done"); loaderGone = true; onLoaded.forEach((fn) => fn());
   };
