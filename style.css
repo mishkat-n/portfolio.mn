@@ -96,7 +96,7 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.055em;line-height:.92}
 .rail::-webkit-scrollbar{display:none}
 .pcard{flex:0 0 calc(100% / var(--vis) - 12px);min-width:230px;scroll-snap-align:start;border:1px solid var(--line);background:var(--panel);border-radius:20px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;min-height:230px;transition:border-color .25s}
 .pcard:hover{border-color:rgba(242,181,60,.5)}
-.pcard__tag{font:500 11px "Geist Mono",monospace;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.pcard__tag{align-self:flex-start;font:600 11px "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#141312;background:var(--gold);padding:6px 11px;border-radius:7px}
 .pcard h4{margin:60px 0 8px;font-size:22px;font-weight:600;letter-spacing:-.04em;line-height:1.05}
 .pcard p{margin:0;color:var(--body);font-size:14px}
 
@@ -204,3 +204,4 @@ html.goo-ready .venom-hit{bottom:auto;transform:none;padding:0;color:transparent
 .herolinks a{display:inline-flex;align-items:center;gap:6px;font:500 13px "Geist Mono",monospace;color:var(--text);padding:8px 14px;border-radius:10px;background:rgba(232,53,44,.12);border:1px solid rgba(232,53,44,.55);cursor:pointer;transition:transform .2s,background .2s,color .2s}
 .herolinks a::after{content:"↗";color:var(--gold)}
 .herolinks a:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}.herolinks a:hover::after{color:#fff}
+.pcard[style]{background-size:cover;background-position:center}
