@@ -30,9 +30,9 @@ const CONTENT = {
   ],
   strengths: ["Materials handling", "Programming in C", "Science journalism", "Content writing", "Data analysing", "Team management", "Leadership"],
   education: [
-    ["Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204", ["Department of Materials Science & Engineering", "B.Sc. [Engg.] in Materials Science & Engineering"], "2026-Present"],
-    ["Dr. Mahbubur Rahman Mollah College, Jatrabari, Dhaka", ["Higher Secondary Certificate (HSC)", "Group: Science"], "2023-2024 (HSC 25)"],
-    ["Haji Md. Ekhlasuddin Bhuiyan High School & College, Rupganj, Narayanganj", ["Secondary School Certificate (SSC)", "Group: Science"], "2021-2022 (SSC 23)"]
+    ["Rajshahi University of Engineering & Technology (RUET)<br> Rajshahi-6204", ["Department of Materials Science & Engineering", "B.Sc. [Engg.] in Materials Science & Engineering"], "2026-Present"],
+    ["Dr. Mahbubur Rahman Mollah College<br> Jatrabari, Dhaka", ["Higher Secondary Certificate (HSC)", "Group: Science"], "2023-2024 (HSC 25)"],
+    ["Haji Md. Ekhlasuddin Bhuiyan High School & College<br> Rupganj, Narayanganj", ["Secondary School Certificate (SSC)", "Group: Science"], "2021-2022 (SSC 23)"]
   ],
   languages: ["Bangla", "English"],
   revealHint: "Hover the photo",
