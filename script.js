@@ -1,9 +1,9 @@
-/* ===== ALL YOUR CONTENT IS HERE. Edit this, nothing else. ===== */
+  /* ===== ALL YOUR CONTENT IS HERE. Edit this, nothing else. ===== */
 const CONTENT = {
   first: "Mishkat", last: "Noor",
   role: "Undergrad Student",
   code: "ID · 2513012",
-  strapText: "MSE STUDENT • MISHKAT NOOR • ",
+  strapText: "UNDERGRAD STUDENT • MISHKAT NOOR • ",
   badge: "Open to collaborations",
   tagline: "Materials science & engineering student at RUET. I turn how materials behave into clear code, models and presentations.",
   tools: ["AutoCAD", "Code::Blocks", "MATLAB", "SolidWorks", "MS Excel", "MS PowerPoint", "MS Word"],
@@ -12,10 +12,10 @@ const CONTENT = {
     { title: "Programs", note: "Basic C", vis: 1.6, items: [
       { tag: "C program", title: "THERMOGAP 2.0", text: "Thermal expansion and clearance analyzer." },
       { tag: "C program", title: "Tensile Load Safety Checker", text: "Checks whether a tensile load is safe." },
-      { tag: "Proposal", title: "Corrosion Rate Calculator", text: "Weight loss method. Project proposal." } ] },
+      { tag: "Proposal", title: "Corrosion Rate Calculator", text: "Calculates corrosion rate by weight loss method." } ] },
     { title: "Presentations", note: "Slides", vis: 2.6, items: [
-      { tag: "Slides", title: "Bangladeshi Numismatics", text: "A 20 slide presentation." },
-      { tag: "Group talk", title: "From Gen Z to Gen Alpha", text: "15 minute talk at RUET, three speakers." } ] }
+      { tag: "Slides", title: "Bangladeshi Numismatics", text: "A historical journey to Bangladeshi Money System" },
+      { tag: "Group talk", title: "From Gen Z to Gen Alpha", text: "Language Evolution and Our Perspective." } ] }
   ],
   steps: [
     ["Understand", "I start with the theory and what the problem really asks."],
@@ -28,7 +28,7 @@ const CONTENT = {
     "I’m Mishkat Noor, an undergraduate student of Materials Science and Engineering at Rajshahi University of Engineering & Technology.",
     "I’m a General Member at the IEOM RUET Student Chapter (since 5 October 2026) and at the Astronomy & Science Society of RUET (since 25 August 2026) and an Executive Member at Tachyon (since 2 December 2025). Before that, I was an Executive Member at the DMRC Science Club, Dhaka, from January 2024 to February 2025."
   ],
-  strengths: ["Materials thinking", "Programming in C", "Science communication", "Content writing", "Data analysing", "Team management", "Leadership"],
+  strengths: ["Materials handling", "Programming in C", "Science journalism", "Content writing", "Data analysing", "Team management", "Leadership"],
   education: [
     ["Rajshahi University of Engineering & Technology (RUET), Rajshahi-6204", ["Department of Materials Science & Engineering", "B.Sc. [Engg.] in Materials Science & Engineering"], "2026-Present"],
     ["Dr. Mahbubur Rahman Mollah College, Jatrabari, Dhaka", ["Higher Secondary Certificate (HSC)", "Group: Science"], "2023-2024 (HSC 25)"],
