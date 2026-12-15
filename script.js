@@ -94,6 +94,10 @@ $("#copyEmail").addEventListener("click", async (e) => {
   try { await navigator.clipboard.writeText(C.email); e.target.textContent = "Copied"; } catch { e.target.textContent = "Select and copy"; }
   setTimeout(() => (e.target.textContent = "Copy"), 1600);
 });
+$("#copyPhone").addEventListener("click", async (e) => {
+  try { await navigator.clipboard.writeText(C.phone); e.target.textContent = "Copied"; } catch { e.target.textContent = "Select and copy"; }
+  setTimeout(() => (e.target.textContent = "Copy"), 1600);
+});
 const tick = () => { $("#clock").textContent = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Asia/Dhaka" }).format(new Date()); };
 tick(); setInterval(tick, 30000);
 
