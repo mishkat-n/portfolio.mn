@@ -198,3 +198,6 @@ html.goo-ready .venom-hit{bottom:auto;transform:none;padding:0;color:transparent
 @media (prefers-reduced-motion:reduce){
   .strip__track{animation:none}.tl{transform:none}.btn,.nav{transition:none}
 }
+.herolinks{display:flex;gap:22px;margin:-6px 0 22px}
+.herolinks a{color:var(--body);font-size:15px;border-bottom:1px solid var(--line);padding-bottom:2px;transition:color .2s}
+.herolinks a:hover{color:var(--text)}
