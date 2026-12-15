@@ -26,7 +26,7 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.055em;line-height:.92}
 /* nav */
 .nav{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(900px,calc(100% - 24px));z-index:50;display:flex;align-items:center;justify-content:center;padding:17px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(26,25,23,.88);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);transition:transform .4s,opacity .4s}
 .nav.hide{transform:translate(-50%,-140%)}
-.nav__brand{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:17px;letter-spacing:0;text-transform:none}
+.nav__brand{font-family:"Geist Mono",ui-monospace,monospace;font-weight:500;font-size:14px;letter-spacing:-.01em;text-transform:uppercase}
 .nav__links{display:flex;align-items:center;gap:2px;font-size:13px}
 .nav__links a{padding:8px 13px;color:var(--body);border-radius:999px;transition:color .2s}
 .nav__links a:hover{color:var(--text)}
@@ -200,6 +200,7 @@ html.goo-ready .venom-hit{bottom:auto;transform:none;padding:0;color:transparent
 @media (prefers-reduced-motion:reduce){
   .strip__track{animation:none}.tl{transform:none}.btn,.nav{transition:none}
 }
-.herolinks{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 22px}
-.herolinks a{font:500 12px "Geist Mono",monospace;color:var(--body);padding:6px 11px;border-radius:8px;background:var(--panel);border:1px solid var(--line);transition:color .2s,border-color .2s}
-.herolinks a:hover{color:var(--text);border-color:rgba(255,255,255,.25)}
+.herolinks{display:flex;flex-wrap:wrap;gap:10px;margin:-6px 0 22px}
+.herolinks a{display:inline-flex;align-items:center;gap:6px;font:500 13px "Geist Mono",monospace;color:var(--text);padding:8px 14px;border-radius:10px;background:rgba(232,53,44,.12);border:1px solid rgba(232,53,44,.55);cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.herolinks a::after{content:"↗";color:var(--gold)}
+.herolinks a:hover{background:var(--accent);color:#fff;transform:translateY(-2px)}.herolinks a:hover::after{color:#fff}
